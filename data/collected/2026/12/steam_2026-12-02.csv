@@ -1,0 +1,21 @@
+snapshot_utc,steam_appid,steam_name,current_players,total_reviews,total_positive,total_negative,review_score,review_score_desc,error
+2026-12-02T04:23:08+00:00,730,Counter-Strike 2,412265,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,570,Dota 2,401901,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,578080,PUBG: BATTLEGROUNDS,21458,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,1172470,Apex Legends,66373,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,2767030,Marvel Rivals,53132,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,2357570,Overwatch,38707,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,1938090,Call of Duty,69776,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,359550,Tom Clancy's Rainbow Six Siege,73003,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,1203220,NARAKA: BLADEPOINT,12897,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,1085660,Destiny 2,19463,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,230410,Warframe,43389,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,553850,HELLDIVERS 2,18366,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,252490,Rust,40245,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,1623730,Palworld,18326,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,271590,Grand Theft Auto V Legacy,31076,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,1086940,Baldur's Gate 3,31531,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,1245620,ELDEN RING,16388,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,2246340,Monster Hunter Wilds,9668,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,2694490,Path of Exile 2,8089,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
+2026-12-02T04:23:08+00:00,1716740,Starfield,2942,,,,,,reviews: Expecting value: line 1 column 1 (char 0); 
